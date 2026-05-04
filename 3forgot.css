@@ -1,0 +1,112 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-image: url("https://static.vecteezy.com/system/resources/previews/002/844/147/original/closed-padlock-on-digital-background-cyber-security-free-vector.jpg");
+  background-position: center;
+   background-size: cover;
+}
+
+.container {
+  width: 380px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.container h1 {
+  font-size: 26px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.container p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.input-box {
+  width: 100%;
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 12px;
+  padding-left: 40px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.input-box input:focus {
+  border-color: #11998e;
+  box-shadow: 0 0 6px rgba(17, 153, 142, 0.4);
+}
+
+.input-box i {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888;
+}
+
+/* Button */
+.btn {
+  width: 100%;
+  padding: 12px;
+  background: #11998e;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.4s;
+  box-shadow: 0 4px 10px rgba(17, 153, 142, 0.4);
+}
+
+.btn:hover {
+  background: #0d7a6d;
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(17, 153, 142, 0.6);
+}
+
+.link {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.link a {
+  color: #11998e;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.link a:hover {
+  text-decoration: underline;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

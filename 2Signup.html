@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CareerPath - Sign Up</title>
+  <link rel="stylesheet" href="2Signup.css">
+</head>
+<body>
+
+  <div class="signup-container">
+    <h1>CareerPath - Sign Up 🎓</h1>
+    <p>Start your journey with the right career guidance 🚀</p>
+
+    <form id="signupForm">
+
+      <!-- Basic Info -->
+      <label for="name">First Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your first name" required>
+
+      <label for="surname">Surname</label>
+      <input type="text" id="surname" name="surname" placeholder="Enter your surname" required>
+
+      <label for="address">Address</label>
+      <textarea id="address" name="address" placeholder="Enter your address" required></textarea>
+
+      <label for="contact">Contact No.</label>
+      <input type="tel" id="contact" name="contact" placeholder="e.g., +91 9876543210" required>
+
+      <!-- Education Info -->
+      <label for="education">Education</label>
+      <select id="education" name="education" required>
+        <option value="">-- Select your education --</option>
+        <option>10th Pass</option>
+        <option>12th Pass</option>
+        <option>Diploma</option>
+        <option>Undergraduate (B.Tech, B.Sc, etc.)</option>
+        <option>Postgraduate (M.Tech, M.Sc, MBA, etc.)</option>
+      </select>
+
+      <label for="interest">Field of Interest</label>
+      <input type="text" id="interest" name="interest" placeholder="AI, Medicine, Civil Services, etc." required>
+
+      <label for="hobbies">Hobbies</label>
+      <input type="text" id="hobbies" name="hobbies" placeholder="E.g., Reading, Coding, Chess">
+
+      <label for="skills">Skills</label>
+      <input type="text" id="skills" name="skills" placeholder="E.g., Web Dev, Data Analysis">
+
+      <label for="goals">Career Goals</label>
+      <textarea id="goals" name="goals" placeholder="Write about your career goals..."></textarea>
+
+      <!-- Submit Button -->
+      <button type="submit">Sign Up</button>
+    </form>
+
+    <p class="note">Already have an account? <a href="login.html">Login here</a></p>
+  </div>
+
+  <script>
+    document.getElementById("signupForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      
+      const user = {
+        name: document.getElementById("name").value,
+        surname: document.getElementById("surname").value,
+        address: document.getElementById("address").value,
+        contact: document.getElementById("contact").value,
+        education: document.getElementById("education").value,
+        interest: document.getElementById("interest").value,
+        hobbies: document.getElementById("hobbies").value,
+        skills: document.getElementById("skills").value,
+        goals: document.getElementById("goals").value,
+      };
+
+      localStorage.setItem("user", JSON.stringify(user));
+      alert("Signup Successful! Redirecting...");
+      window.location.href = "home.html"; // Redirect after signup
+    });
+  </script>
+
+</body>
+</html>
